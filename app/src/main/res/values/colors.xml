@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="mat_yesil">#2D422D</color>
+    <color name="krem_beyaz">#F5F5DC</color>
+</resources>

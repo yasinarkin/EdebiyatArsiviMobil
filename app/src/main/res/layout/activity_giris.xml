@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mat_yesil"
+    android:orientation="vertical"
+    android:padding="40dp"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EDEBİYAT ARŞİVİ"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:fontFamily="serif"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kelimelerin zamansız yolculuğu..."
+        android:textColor="#F5F5DC"
+        android:textSize="14sp"
+        android:fontFamily="serif"
+        android:layout_marginBottom="50dp"/>
+
+    <EditText
+        android:id="@+id/editKullanici"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Kullanıcı Adı (admin)"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#A0A0A0"
+        android:backgroundTint="#FFFFFF"
+        android:layout_marginBottom="20dp"/>
+
+    <EditText
+        android:id="@+id/editSifre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Şifre (1234)"
+        android:inputType="textPassword"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#A0A0A0"
+        android:backgroundTint="#FFFFFF"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btnGiris"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GİRİŞ YAP"
+        android:backgroundTint="#BDBF96"
+        android:textColor="#2D422D"
+        android:textStyle="bold"/>
+
+</LinearLayout>
